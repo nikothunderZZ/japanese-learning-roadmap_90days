@@ -1,6 +1,6 @@
 # Roadmap Bahasa Jepang 90 Hari
 
-Website roadmap pembelajaran bahasa Jepang intensif 90 hari menuju level N3.
+Website roadmap pembelajaran bahasa Jepang 90 hari menuju pemahaman yang tidak asing.
 
 ## Tech Stack
 
