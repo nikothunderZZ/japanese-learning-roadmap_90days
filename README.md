@@ -71,4 +71,4 @@ src/
 
 ## Note
 
-Data pembelajaran dan struktur roadmap 90 hari sudah diresearch dan tidak boleh diubah.
+Data pembelajaran dan struktur roadmap 90 hari sudah diresearch dan tidak direkomendasikan untuk diubah.
